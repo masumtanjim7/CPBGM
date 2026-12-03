@@ -1,0 +1,12 @@
+{
+  "name": "pms-fast-track",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "setup:admin": "node --env-file-if-exists=.env setup-admin.mjs",
+    "check": "node --check server.mjs && node --check admin-auth.mjs && node --check setup-admin.mjs && node --check public/app.js && node --check public/ledger.js && node --check public/icons.js && node --check public/admin.js && node --check public/market.js"
+  },
+  "engines": { "node": ">=22" }
+}

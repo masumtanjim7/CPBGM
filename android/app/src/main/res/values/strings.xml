@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">CPBGM</string>
+    <string name="starting">Opening CPBGM…</string>
+    <string name="offline_title">You’re offline</string>
+    <string name="offline_message">Please connect to the internet and try again.</string>
+    <string name="unavailable_title">Unable to connect</string>
+    <string name="unavailable_message">Please try again in a moment.</string>
+    <string name="retry">Retry</string>
+    <string name="export_saved">File saved</string>
+    <string name="export_failed">Could not save the file</string>
+</resources>
